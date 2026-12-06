@@ -148,4 +148,6 @@ npm run typecheck # Check TypeScript without building
 ---
 
 
+## End every working session with a wrap
+
 The nightly compliance journal and the compliance reviewer only record what was decided, and why, if a wrap is posted. At the end of any session that changed something or decided something, post a short **Session summary** to #northlight-build-log (Slack channel `C0BJDF448P6`) with these labelled lines: `Done:`, `Decisions:` (each with `Why:`), `Actions:`, `Still open:`, `Learned:`. Say "none" for an empty one. Only a post headed "Session summary" or "Day wrap" counts. No client names, no real people, no credentials. Ask Elizabeth first if you are unsure what to include; she approves what goes out.
