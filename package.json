@@ -73,5 +73,9 @@
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true
     }
+  },
+  "overrides": {
+    "tar": "^8.1.4",
+    "cross-spawn": "^7.1.2"
   }
 }
