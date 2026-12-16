@@ -11,6 +11,14 @@ Format: [Keep a Changelog](https://keepachangelog.com) · Versioning: [SemVer](h
 
 ---
 
+## [1.0.9] — 2026-12-16
+
+### Security
+- Updated Electron to 43.10.0, which includes the Node.js security fixes from December 2026.
+
+
+---
+
 ## [1.0.8] — 2026-12-07
 
 ### Security
