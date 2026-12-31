@@ -36,6 +36,12 @@ Connect your Google Drive, Microsoft OneDrive, and Dropbox accounts and see ever
 
 ---
 
+## First-run warnings
+
+First-run warnings are expected. Windows may say "Windows protected your PC" because the installer is not signed with a paid certificate: choose More info, then Run anyway. Google may say "Google hasn't verified this app" while its review is in progress: choose Advanced, then Go to Northlight Vault. Vault asks for read-only access and cannot change or delete your files.
+
+---
+
 ## Connecting accounts
 
 1. Open Northlight Vault
